@@ -1,3 +1,4 @@
+**Retinal Vessel Segmentation Using U-Net and Attention U-Net**
 This project focuses on automated segmentation of retinal vascular structures using deep learning models, namely U-Net and Attention U-Net, on the OCTA-500 dataset. The study investigates the segmentation of five retinal structures: arteries, veins, capillaries, large vessels, and the Foveal Avascular Zone (FAZ).
 
 Five-fold cross-validation is employed to evaluate model performance using Dice Score, ROC-AUC, and other segmentation metrics.
